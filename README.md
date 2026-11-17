@@ -14,7 +14,7 @@ My CV records my role as **Project Research Scientist I at CSIR–Institute of G
 | Population pharmacogenomics and medical variation | [Medical_Relevance_GI](https://github.com/AnkitMukherji/Medical_Relevance_GI): annotation harmonization, population frequencies, star alleles, and scientific figures |
 | Consortium-scale genomics | [Flagship-Paper-Codes](https://github.com/AnkitMukherji/Flagship-Paper-Codes): a fork of GenomeIndia consortium analysis code, with upstream provenance |
 | FRDA disease biology | [Blood transcriptomics](https://github.com/AnkitMukherji/FRDA_Analysis) and [cardiac maturation](https://github.com/AnkitMukherji/FRDA_Cardiomyopathy_Analysis): expression, pathways, networks, and phenotype-aware interpretation |
-| SCA12 clinical genetics | [SCA12_Analysis](https://github.com/AnkitMukherji/SCA12_Analysis): repeat sizes, clinical phenotypes, and research visualization; the isoform/promoter project is described in the CV |
+| SCA12 clinical genetics | [SCA12_Analysis](https://github.com/AnkitMukherji/SCA12_Analysis): repeat-size and phenotype analysis, short- and long-read PPP2R2B transcript reconstruction, and exploratory organoid single-cell analysis |
 | Statistical genetics | [statistical_genetics](https://github.com/AnkitMukherji/statistical_genetics): colocalisation, fine-mapping concepts, prior sensitivity, and LD alignment |
 | Haplotype methods | [Phasing_Imputation](https://github.com/AnkitMukherji/Phasing_Imputation): SHAPEIT5 and Beagle workflow |
 | Single-cell methods | [single_cell_analysis](https://github.com/AnkitMukherji/single_cell_analysis) and [Paper_Replication](https://github.com/AnkitMukherji/Paper_Replication): Python/R workflows and methodological comparison |
