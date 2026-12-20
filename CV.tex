@@ -7,7 +7,7 @@
 %----------------------------------------------------------------------------------
 % Packages
 %----------------------------------------------------------------------------------
-\usepackage[a4paper,top=1.35cm,bottom=1.25cm,left=1.55cm,right=1.55cm]{geometry}
+\usepackage[a4paper,top=1.35cm,bottom=1.0cm,left=1.55cm,right=1.55cm]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
@@ -23,6 +23,7 @@
 % General formatting
 %----------------------------------------------------------------------------------
 \pagestyle{empty}
+\linespread{0.98}
 
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
@@ -39,7 +40,7 @@
   [\vspace{0.15em}\color{rulecolor}\titlerule]
 
 \titlespacing*{\section}
-  {0pt}{0.75em}{0.5em}
+  {0pt}{0.6em}{0.4em}
 
 % Compact but breathable lists
 \setlist[itemize]{
@@ -53,7 +54,7 @@
 
 \setlist[enumerate]{
     leftmargin=1.45em,
-    itemsep=0.4em,
+    itemsep=0.2em,
     topsep=0.2em,
     parsep=0em,
     after=\vspace{0.2em}
@@ -121,9 +122,9 @@ Barrackpore, Kolkata, West Bengal, India
 
 \section{Research Interests}
 
-Computational Genomics \textbullet\ Population Genomics \textbullet\ Human Genetic Variation
-\textbullet\ Pharmacogenomics \textbullet\ Transcriptomics \textbullet\ Functional Genomics
-\textbullet\ Disease Biology \textbullet\ Precision Medicine \textbullet\ Statistical Genomics
+Transcript Diversity and Isoform Regulation \textbullet\ Neurogenetics
+\textbullet\ Repeat Expansion Disorders \textbullet\ Transcriptomics \textbullet\ Functional Genomics
+\textbullet\ Human Genetic Variation \textbullet\ Population and Medical Genomics
 
 %==================================================================================
 % EDUCATION
@@ -155,9 +156,10 @@ Computational Genomics \textbullet\ Population Genomics \textbullet\ Human Genet
 {CSIR--Institute of Genomics and Integrative Biology (CSIR--IGIB), Delhi}
 {}
 
-\project{Repeat Expansion and PPP2R2B Transcript Regulation in SCA12}
+\project{PPP2R2B Transcript Diversity and Regulation in Spinocerebellar Ataxia Type 12}
 \begin{itemize}
-\item Investigating whether the \textbf{SCA12-associated PPP2R2B repeat expansion} alters \textbf{promoter selection, 5$'$ transcript architecture, and allele-specific expression} during neuronal differentiation through isoform-level transcript analysis.
+\item Investigating whether the \textbf{SCA12-associated PPP2R2B repeat expansion} alters \textbf{promoter selection, 5$'$ transcript architecture, and allele-specific expression} during neuronal differentiation.
+\item Investigating changes in \textbf{PPP2R2B transcript diversity and isoform-level expression} across neuronal differentiation stages and their potential relevance to SCA12.
 \end{itemize}
 
 \entry
@@ -166,17 +168,17 @@ Computational Genomics \textbullet\ Population Genomics \textbullet\ Human Genet
 {CSIR--Institute of Genomics and Integrative Biology (CSIR--IGIB), Delhi}
 {}
 
-\project{Blood Transcriptomics and Cardiomyopathy Heterogeneity in GAA Expansion-associated FRDA}
+\project{Transcriptomic Heterogeneity and Cardiac Susceptibility in Friedreich Ataxia}
 \begin{itemize}
-\item Investigating why individuals with \textbf{GAA repeat expansion-associated Friedreich Ataxia (FRDA)} differ in cardiomyopathy status, using \textbf{blood RNA-seq and iPSC-derived cardiomyocyte transcriptomics} to explore systemic disease signatures and candidate mechanisms of cardiac involvement.
-\item Analyzing blood RNA-seq data from FRDA patients and controls to characterize the \textbf{blood transcriptomic landscape}, identify differentially expressed genes and dysregulated pathways, and examine associations with clinical severity.
-\item Comparing cardiomyopathic and non-cardiomyopathic FRDA models, both carrying disease-causing GAA repeat expansions, to identify \textbf{transcriptional differences and candidate pathways underlying cardiac susceptibility}.
-\item Analyzing iPSC-derived cardiomyocyte transcriptomes at \textbf{Day 15 and Day 52 of differentiation} to investigate stage-specific remodeling and pathways linking FXN deficiency to cardiac pathology.
+\item Investigating why individuals with \textbf{GAA repeat expansion-associated FRDA} differ in cardiomyopathy status through complementary analyses of \textbf{blood RNA-seq and iPSC-derived cardiomyocyte transcriptomes}.
+\item Characterizing \textbf{blood gene-expression signatures and dysregulated pathways} associated with FRDA and clinical severity.
+\item Comparing cardiomyopathic and non-cardiomyopathic FRDA models to identify \textbf{transcriptional differences and candidate pathways associated with cardiac susceptibility}.
+\item Examining cardiomyocyte transcriptomes at \textbf{Day 15 and Day 52 of differentiation} to distinguish maturation-associated changes from disease-associated transcriptional patterns.
 \end{itemize}
 
 \project{GenomeIndia Database (GI-DB): \href{https://ibdc.dbt.gov.in/gidb/}{ibdc.dbt.gov.in/gidb/}}
 \begin{itemize}
-\item Contributing author to \textbf{GI-DB}, a publicly accessible genomic database cataloguing genetic variation identified from \textbf{9,768 whole genomes representing 83 Indian populations}.
+\item \textbf{Joint first author} of the GI-DB publication in \textbf{Nucleic Acids Research}, describing a public genomic resource derived from \textbf{9,768 whole genomes representing 83 Indian populations}.
 \item Contributed to large-scale \textbf{variant processing, quality assessment, normalization, functional annotation and population-level analyses} supporting the construction of a comprehensive Indian genomic variation resource.
 \end{itemize}
 
@@ -184,8 +186,7 @@ Computational Genomics \textbullet\ Population Genomics \textbullet\ Human Genet
 \begin{itemize}
 \item Investigating the landscape of \textbf{clinically actionable pharmacogenomic variation} across the Indian population using whole-genome sequencing data from \textbf{9,768 individuals representing 83 genetically diverse Indian populations}.
 \item Curated and harmonized pharmacogenomic evidence from \textbf{PharmGKB, CPIC, PharmVar, and ClinPGx} to identify clinically actionable SNPs, indels, and star alleles relevant to drug response.
-\item Characterized \textbf{population-specific allele-frequency variation} across Indian populations and compared pharmacogenomic profiles with global populations to identify differences with potential implications for precision medicine.
-\item Analyzed clinically important pharmacogenes and star-allele haplotypes to infer \textbf{drug metabolizer phenotypes}, identifying population groups with potentially altered responses to commonly prescribed therapeutics.
+\item Characterized \textbf{population-specific allele-frequency variation} relative to global populations and inferred \textbf{drug metabolizer phenotypes} from pharmacogene star-allele haplotypes to assess potential implications for drug response and precision medicine.
 \item Characterized \textbf{putative deleterious missense variants} using REVEL/CADD prioritization, ClinVar and GWAS Catalog annotations, and population-level comparisons to assess \textbf{clinical relevance and population-specific enrichment}.
 \end{itemize}
 
@@ -234,6 +235,8 @@ Computational Genomics \textbullet\ Population Genomics \textbullet\ Human Genet
 \section{Publications}
 
 \begin{enumerate}
+\item Uppili, B., \textbf{Mukherjee, A.\textsuperscript{*}}, \textit{et al.} (2026). \textit{GI-DB: a comprehensive variant database for exploring the extensive genetic diversity of the Indian population}. \textbf{Nucleic Acids Research}, gkag1179. \href{https://doi.org/10.1093/nar/gkag1179}{DOI: 10.1093/nar/gkag1179}
+
 \item Subramanian, K., Bhattacharyya, C., \textbf{Mukherjee, A\textsuperscript{*}}, \textit{et al.} (2026). \textit{An Atlas of Indian Genetic Diversity}. \textbf{medRxiv}. Preprint. \href{https://doi.org/10.64898/2026.03.20.26348801}{DOI: 10.64898/2026.03.20.26348801}
 
 \item Mondal, D., Bhattacharyya, C., \textbf{Mukherjee, A.}, \textit{et al.} (2026). \textit{Capturing India’s phenotypic diversity: Health insights from the GenomeIndia project}. \textbf{medRxiv}. Preprint. \href{https://doi.org/10.64898/2026.04.01.26349926}{DOI: 10.64898/2026.04.01.26349926}
@@ -266,8 +269,8 @@ Computational Genomics \textbullet\ Population Genomics \textbullet\ Human Genet
 \section{Technical Expertise}
 
 \skill{Programming \& Statistical Computing}{Python (NumPy, Pandas) \textbullet\ R (Tidyverse, Bioconductor, ggplot2) \textbullet\ Bash/Shell (awk, sed) \textbullet\ Perl}
-\skill{Population \& Medical Genomics}{Population genomics \textbullet\ Pharmacogenomics \textbullet\ GWAS \textbullet\ Variant prioritization \textbullet\ Functional annotation}
 \skill{Transcriptomics \& Functional Genomics}{Bulk RNA-seq analysis \textbullet\ Single-cell RNA-seq analysis \textbullet\ Gene-set and pathway enrichment \textbullet\ Gene co-expression analysis (WGCNA)}
+\skill{Population \& Medical Genomics}{Population genomics \textbullet\ Pharmacogenomics \textbullet\ GWAS \textbullet\ Variant prioritization \textbullet\ Functional annotation}
 \skill{Computational Infrastructure}{HPC \textbullet\ SLURM \textbullet\ Git/GitHub \textbullet\ Conda/Bioconda \textbullet\ Docker \textbullet\ Singularity}
 
 %==================================================================================
