@@ -7,6 +7,10 @@ My CV records my role as **Project Research Scientist I at CSIR–Institute of G
 
 [View CV (PDF)](CV.pdf) · [LaTeX source](CV.tex) · [Google Scholar](https://scholar.google.com/citations?user=2D5kUnQAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0005-5847-5986) · [LinkedIn](https://www.linkedin.com/in/ankit-mukherjee-647ab81ba/)
 
+## Current transcriptomics work
+
+I investigate **PPP2R2B promoter usage and alternative 5′ transcript ends in SCA12**, combining targeted 5′ RACE long reads with short-read splice-junction support. I am also studying **FXN isoform diversity across blood, cardiac and neural datasets in FRDA**. These are ongoing research questions; the linked repositories describe the code currently available.
+
 ## Selected publication
 
 **GI-DB: a comprehensive variant database for exploring the extensive genetic diversity of the Indian population.** Uppili B, Mukherjee A, et al. *Nucleic Acids Research*, gkag1179. Published online 19 November 2026. **Joint first author.** [Journal article](https://doi.org/10.1093/nar/gkag1179)
