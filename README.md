@@ -19,7 +19,7 @@ My contributions included data curation, formal analysis, methodology, visualiza
 | --- | --- |
 | Population pharmacogenomics and medical variation | [Medical_Relevance_GI](https://github.com/AnkitMukherji/Medical_Relevance_GI): annotation harmonization, population frequencies, star alleles, and scientific figures |
 | Consortium-scale genomics | [Flagship-Paper-Codes](https://github.com/AnkitMukherji/Flagship-Paper-Codes): a fork of GenomeIndia consortium analysis code, with upstream provenance |
-| FRDA disease biology | [Blood transcriptomics](https://github.com/AnkitMukherji/FRDA_Analysis) and [cardiac maturation](https://github.com/AnkitMukherji/FRDA_Cardiomyopathy_Analysis): expression, pathways, networks, and phenotype-aware interpretation |
+| FRDA disease biology | [Cardiac maturation](https://github.com/AnkitMukherji/FRDA_Cardiomyopathy_Analysis): cardiomyocyte expression and phenotype-aware analysis. [Blood biomarker study](https://github.com/AnkitMukherji/FRDA_Biomarker_Study_From_Blood_Transcriptomics) is initialized; [isoform analysis](https://github.com/AnkitMukherji/Isoform-level-analysis-of-Friedreich-Ataxia) is a scaffold. Their current branches do not contain analysis implementations. |
 | SCA12 clinical genetics | [SCA12_Analysis](https://github.com/AnkitMukherji/SCA12_Analysis): repeat-size and phenotype analysis, short- and long-read PPP2R2B transcript reconstruction, and exploratory organoid single-cell analysis |
 | Statistical genetics | [statistical_genetics](https://github.com/AnkitMukherji/statistical_genetics): colocalisation, fine-mapping concepts, prior sensitivity, and LD alignment |
 | Haplotype methods | [Phasing_Imputation](https://github.com/AnkitMukherji/Phasing_Imputation): SHAPEIT5 and Beagle workflow |
